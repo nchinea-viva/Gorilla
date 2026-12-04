@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2026/11/26 15:22:57.496,=C:\Users\nchinea\OneDrive - Vivaticket S.p.A\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/11/26 15:23:46.276,C:\Sviluppo\Nicola\Source\Gorilla\uMain.pas=C:\Users\nchinea\OneDrive - Vivaticket S.p.A\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/11/26 15:23:46.276,C:\Sviluppo\Nicola\Source\Gorilla\uMain.dfm=C:\Users\nchinea\OneDrive - Vivaticket S.p.A\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/11/26 15:23:51.887,C:\Sviluppo\Nicola\Source\Gorilla\Gorilla.dproj=C:\Users\nchinea\OneDrive - Vivaticket S.p.A\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
